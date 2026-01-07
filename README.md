@@ -68,3 +68,25 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+
+
+# Axios Practice Project
+
+This is a React project to practice **Axios** HTTP requests.
+
+## Features
+
+### Posts
+- Fetch posts from `jsonplaceholder`
+- Add new posts
+- Edit and update posts
+- Delete posts
+
+### Comments
+- Fetch comments from `jsonplaceholder`
+- Add new comments
+
+## Technologies
+- React
+- Axios
+- Bootstrap
