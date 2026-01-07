@@ -90,3 +90,15 @@ This is a React project to practice **Axios** HTTP requests.
 - React
 - Axios
 - Bootstrap
+
+## How to Run
+
+1. Clone the repository:
+   ```bash
+   git clone https://github.com/SHARMILA-CS/axios-practice.git
+2. Navigate to the project folder:
+cd axios-practice
+3. Install dependencies:
+npm install
+4. Start the development server:
+npm start
